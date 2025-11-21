@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Argument Strength Checker</title>
+    <link rel="stylesheet" href="frontend.css" />
+</head>
+<body>
+    <div class="app-shell">
+        <header class="app-header">
+            <div class="brand">Argument Strength Checker</div>
+            <div class="subtitle">Rule-based analysis of your reasoning</div>
+        </header>
+
+        <main class="app-main">
+            <section class="card input-card">
+                <h2>Enter Your Argument</h2>
+                <p class="hint">Paste or type any argument. The analyzer will score its strength, list weaknesses, detect fallacies, and suggest an improved version.</p>
+                <textarea id="argument-input" rows="6" placeholder="Example: Social media is bad because everyone wastes time there, so it should be banned."></textarea>
+                <div class="actions">
+                    <button id="analyze-btn">Analyze Argument</button>
+                    <span id="status" class="status"></span>
+                </div>
+            </section>
+
+            <section class="results-grid">
+                <div class="card score-card">
+                    <h3>Strength Score</h3>
+                    <div id="score" class="score-value">–</div>
+                    <div id="explanation" class="score-explanation"></div>
+                </div>
+
+                <div class="card list-card">
+                    <h3>Weaknesses</h3>
+                    <ul id="weaknesses" class="list"></ul>
+                </div>
+
+                <div class="card list-card">
+                    <h3>Detected Fallacies</h3>
+                    <ul id="fallacies" class="list"></ul>
+                </div>
+
+                <div class="card improved-card">
+                    <h3>Improved Version</h3>
+                    <div id="improved" class="improved-text"></div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <span>Rule-based, non-ML analyzer · Designed for clarity and logical structure</span>
+        </footer>
+    </div>
+
+    <script src="frontend.js"></script>
+</body>
+</html>
